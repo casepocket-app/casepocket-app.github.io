@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CasePocket – polityka prywatności</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Polityka prywatności</h1>
+  <p class="lead">CasePocket · obowiązuje od 28 listopada 2026</p>
+  <nav>
+    <a href="index.html">Strona główna</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <h2>1. W skrócie</h2>
+  <p>CasePocket nie ma własnego serwera. Twórca aplikacji nie zbiera, nie otrzymuje i nie ma dostępu do danych wpisywanych w aplikacji ani do plików użytkownika. Aplikacja nie zawiera reklam ani narzędzi śledzących i analitycznych.</p>
+
+  <h2>2. Gdzie są dane</h2>
+  <ul>
+    <li><strong>Na urządzeniu</strong> – baza danych i dokumenty są przechowywane lokalnie na iPhonie, iPadzie lub Macu (i w kopii zapasowej urządzenia, jeśli użytkownik ją ma).</li>
+    <li><strong>W miejscu wybranym przez użytkownika</strong> – jeśli włączy synchronizację: iCloud (Apple), Microsoft OneDrive / SharePoint, Google Drive, serwer WebDAV albo wskazany folder. Dane są tam zapisywane na koncie użytkownika, a przy dostawcach innych niż iCloud są wcześniej szyfrowane na urządzeniu kluczem chronionym hasłem biblioteki, którego twórca aplikacji nie zna.</li>
+  </ul>
+
+  <h2>3. Dostęp do Google Drive</h2>
+  <p>Gdy użytkownik wybierze Google Drive, aplikacja prosi o:</p>
+  <ul>
+    <li><strong>drive.file</strong> – dostęp wyłącznie do plików i folderów utworzonych przez CasePocket (folder „CasePocket” na Dysku). Służy tylko do zapisu i odczytu zaszyfrowanej biblioteki w celu synchronizacji urządzeń użytkownika. Aplikacja nie widzi innych plików na Dysku.</li>
+    <li><strong>adres e-mail</strong> – tylko po to, by pokazać w ustawieniach, które konto jest połączone.</li>
+  </ul>
+  <p>Dane z Google są przesyłane bezpośrednio między urządzeniem użytkownika a Google. Nie są przekazywane twórcy aplikacji ani nikomu innemu, nie są sprzedawane ani używane do reklam czy do trenowania modeli. Korzystanie z danych otrzymanych z interfejsów API Google jest zgodne z <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, w tym z wymogami „Limited Use”.</p>
+
+  <h2>4. Dostęp do Microsoft OneDrive / SharePoint</h2>
+  <p>Gdy użytkownik wybierze Microsoft 365, aplikacja prosi o dostęp do plików (Files.ReadWrite.All), stały dostęp (offline_access) i podstawowy profil (User.Read; imię i e-mail – tylko do wyświetlenia w ustawieniach), a przy SharePoint także o dostęp do witryn (Sites.ReadWrite.All). Aplikacja używa tych uprawnień wyłącznie do zapisu i odczytu swojego folderu „CasePocket” w wybranym miejscu.</p>
+
+  <h2>5. Klucze logowania</h2>
+  <p>Klucze dostępu do Google i Microsoft oraz klucz biblioteki są przechowywane w pęku kluczy (Keychain) na urządzeniu użytkownika i nie opuszczają go.</p>
+
+  <h2>6. Cofnięcie dostępu i usunięcie danych</h2>
+  <ul>
+    <li>W aplikacji: Ustawienia → Miejsce przechowywania → „Rozłącz to urządzenie”.</li>
+    <li>Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Microsoft: <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> (konta prywatne) lub panel administratora Microsoft 365.</li>
+    <li>Dane zapisane w chmurze usuwa się, kasując folder „CasePocket” u dostawcy. Dane na urządzeniu – w aplikacji (Ustawienia → Zresetuj aplikację) lub usuwając aplikację.</li>
+  </ul>
+
+  <h2>7. Kontakt</h2>
+  <p><a href="mailto:casepocket.support@gmail.com">casepocket.support@gmail.com</a></p>
+
+  <hr id="en">
+
+  <h1>Privacy Policy</h1>
+  <p class="lead">CasePocket · effective 28 November 2026</p>
+
+  <h2>1. Summary</h2>
+  <p>CasePocket has no server of its own. The developer does not collect, receive or have access to the data entered in the app or to users' files. The app contains no ads, tracking or analytics.</p>
+
+  <h2>2. Where data is stored</h2>
+  <ul>
+    <li><strong>On the device</strong> – the database and documents are stored locally on the iPhone, iPad or Mac (and in the device backup, if the user has one).</li>
+    <li><strong>In the place the user chooses</strong> – if sync is turned on: iCloud (Apple), Microsoft OneDrive / SharePoint, Google Drive, a WebDAV server or a chosen folder. Data is stored in the user's own account; for providers other than iCloud it is first encrypted on the device with a key protected by the library password, which the developer does not know.</li>
+  </ul>
+
+  <h2>3. Google Drive access</h2>
+  <p>When the user chooses Google Drive, the app requests:</p>
+  <ul>
+    <li><strong>drive.file</strong> – access only to files and folders created by CasePocket (the "CasePocket" folder in Drive). It is used solely to write and read the encrypted library that syncs the user's own devices. The app cannot see any other files in Drive.</li>
+    <li><strong>email address</strong> – only to show in settings which account is connected.</li>
+  </ul>
+  <p>Google data travels directly between the user's device and Google. It is not transferred to the developer or anyone else, not sold, and not used for advertising or for training models. CasePocket's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>4. Microsoft OneDrive / SharePoint access</h2>
+  <p>When the user chooses Microsoft 365, the app requests file access (Files.ReadWrite.All), offline access (offline_access) and the basic profile (User.Read; name and email, only to display in settings), and for SharePoint also site access (Sites.ReadWrite.All). The app uses these permissions only to write and read its own "CasePocket" folder in the chosen place.</p>
+
+  <h2>5. Sign-in keys</h2>
+  <p>Google and Microsoft access tokens and the library key are stored in the Keychain on the user's device and never leave it.</p>
+
+  <h2>6. Revoking access and deleting data</h2>
+  <ul>
+    <li>In the app: Settings → Storage location → "Disconnect this device".</li>
+    <li>Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Microsoft: <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> (personal accounts) or the Microsoft 365 admin center.</li>
+    <li>Cloud data is deleted by deleting the "CasePocket" folder at the provider. Device data – in the app (Settings → Reset app) or by deleting the app.</li>
+  </ul>
+
+  <h2>7. Contact</h2>
+  <p><a href="mailto:casepocket.support@gmail.com">casepocket.support@gmail.com</a></p>
+
+  <footer>© 2026 CasePocket</footer>
+</main>
+</body>
+</html>
